@@ -14,4 +14,3 @@ type: Task
 ## Acceptance criteria
 
 <!-- Concise bullets defining what "done" looks like. -->
-- 

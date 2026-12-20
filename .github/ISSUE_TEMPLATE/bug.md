@@ -1,5 +1,5 @@
 ---
-name: Bug
+name: Bug report
 about: Report broken behavior, a regression, or an unexpected failure
 title: ""
 type: Bug
